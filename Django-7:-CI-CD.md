@@ -1,1 +1,0 @@
-# Django 7: CI/CD
