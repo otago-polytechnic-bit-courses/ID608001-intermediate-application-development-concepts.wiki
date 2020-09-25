@@ -1,1 +1,1 @@
-# Tutorial: Prettier
+# Prettier
