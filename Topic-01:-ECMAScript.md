@@ -1,5 +1,7 @@
 # ECMAScript
 
+<hr />
+
 # Practical 01:
 
 ## Overview
