@@ -1,7 +1,5 @@
-# Node.js
-Node.js is an open-source, cross-platform JS runtime environment that executes JS code outside a web browser.
+# React 1
 
-# Express
 
 <hr />
 
