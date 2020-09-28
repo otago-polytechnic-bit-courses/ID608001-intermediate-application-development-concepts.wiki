@@ -1,4 +1,4 @@
-# GraphQL
+# Automation Testing
 
 <hr />
 
