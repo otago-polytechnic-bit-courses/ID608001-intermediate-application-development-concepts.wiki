@@ -1,4 +1,4 @@
-# React 1
+# React
 
 
 <hr />
